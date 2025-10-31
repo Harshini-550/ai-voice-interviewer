@@ -10,7 +10,7 @@ import os
 import re
 
 # ============= CONFIG =============
-GOOGLE_API_KEY = "AIzaSyD4U3uHYkqQjavcVi4kowtnL1lXCSFgpI4"
+GOOGLE_API_KEY = "YOUR_GOOGLE_API_KEY"
 client = genai.Client(api_key=GOOGLE_API_KEY)
 
 LANG_MAP = {"English": "en", "Hindi": "hi", "Telugu": "te"}
@@ -177,5 +177,6 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue="teal", secondary_hue="amber")) 
     4. Click *🎙 Start Interview*
     5. Speak your answer — AI continues automatically
     """)
+
 
 demo.launch()
